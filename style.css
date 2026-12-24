@@ -62,7 +62,9 @@ nav .name { font-weight: 700; margin-right: auto; }
 
 /* Current work */
 .big { font-size: clamp(20px, 2.2vw, 25px); line-height: 1.45; max-width: 44ch; }
-.why { font-size: clamp(22px, 2.6vw, 29px); line-height: 1.25; font-weight: 700; color: var(--brand); max-width: 24ch; }
+.why { font-size: 19px; }
+.goal { font-weight: 600; color: var(--mark); }
+.aim { font: 700 clamp(32px, 3.7vw, 44px)/1.1 var(--head); letter-spacing: -.02em; color: var(--brand); text-wrap: balance; margin: 6px 0 14px; }
 
 #lila .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 0 64px; align-items: center; }
 #lila h2, #lila .where { grid-column: 1 / -1; }
