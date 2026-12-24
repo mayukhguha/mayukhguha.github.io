@@ -81,7 +81,7 @@ nav a[aria-current] { box-shadow: inset 0 -4px var(--accent); font-weight: 600; 
 .page > h2, .page > .intro { text-align: center; }
 .page > h2 { margin-bottom: 22px; }
 #snapshot h2 { margin-bottom: 36px; }
-.page > .intro { max-width: 60ch; margin: 0 auto 44px; text-wrap: balance; }
+.page > .intro { max-width: none; margin: 0 auto 44px; text-wrap: balance; }
 .page > .filters { justify-content: center; margin-bottom: 24px; }
 
 /* Projects */
@@ -106,8 +106,10 @@ nav a[aria-current] { box-shadow: inset 0 -4px var(--accent); font-weight: 600; 
 .story .where { color: var(--pale-text, var(--pale)); margin-bottom: 6px; }
 .story p { max-width: 66ch; }
 .story a { color: var(--on-band); }
+.story .where a { color: inherit; }
 
 /* Publications */
+.page > .pat { margin-top: 48px; }
 .pubs { list-style: none; padding: 0; margin-bottom: 24px; }
 .pubs li { display: grid; grid-template-columns: 64px 1fr; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .pubs a { font-weight: 600; }
