@@ -1,22 +1,22 @@
 @charset "utf-8";
 /* Colors: change these lines to recolor the whole site */
 :root {
-  --band: #0b4650;       /* menu, top of home page, story and contact */
+  --band: #262b30;       /* menu, top of home page, story and contact */
   --on-band: #ffffff;    /* text on those areas */
-  --brand: #0b4650;      /* links and headings on white */
-  --tint: #e6f2ee;       /* pale background */
-  --accent: #f2643d;     /* main button and highlights */
-  --on-accent: #2b0d04;
-  --mark: #b83a17;       /* key results */
-  --year: #ffb39c;       /* years in the story */
-  --pale: #cfe8e1;
-  --rule: #3c6d75;
-  --shade: #062d34;
+  --brand: #262b30;      /* links and headings on white */
+  --tint: #f1f2f1;       /* pale background */
+  --accent: #3dbb9c;     /* main button and highlights */
+  --on-accent: #04261d;
+  --mark: #0c735c;       /* key results */
+  --year: #8adcc6;       /* years in the story */
+  --pale: #dfe4e3;
+  --rule: #505960;
+  --shade: #111417;
   --edge: transparent;
-  --w1: #dcebe7; --w2: #a9d3ca; --w3: #5fa9a2; --w4: #f7b29c;
-  --ink: #12272b;
-  --soft: #4b6166;
-  --line: #d3dfdd;
+  --w1: #e6e9e8; --w2: #c3cac9; --w3: #8b9696; --w4: #a9dfd0;
+  --ink: #1c2023;
+  --soft: #555d62;
+  --line: #dcdfde;
   --text: "Hanken Grotesk", system-ui, sans-serif;
   --head: var(--text);
   color-scheme: light;
@@ -46,7 +46,6 @@ footer { flex: 1; }
 .top { position: sticky; top: 0; z-index: 2; background: var(--band); border-bottom: 1px solid var(--edge); }
 nav { max-width: 1160px; margin: 0 auto; padding: 0 12px; display: flex; overflow-x: auto; }
 nav a { flex: none; padding: 14px 12px; color: var(--on-band); text-decoration: none; font-size: 16px; }
-nav a:hover { text-decoration: underline; }
 nav a[aria-current] { box-shadow: inset 0 -4px var(--accent); font-weight: 600; }
 nav .name { font-weight: 700; margin-right: auto; }
 
@@ -74,7 +73,6 @@ nav .name { font-weight: 700; margin-right: auto; }
 .doors a { padding: 22px 0; border-top: 2px solid var(--brand); text-decoration: none; color: var(--ink); }
 .doors b { display: block; font-size: 25px; color: var(--brand); }
 .doors b::after { content: " →"; color: var(--mark); }
-.doors a:hover b { text-decoration: underline; }
 .fig { font-weight: 700; font-size: 27px; line-height: 1.12; letter-spacing: -.01em; color: var(--mark); }
 
 /* Projects */
