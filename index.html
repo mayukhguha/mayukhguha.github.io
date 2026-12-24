@@ -17,7 +17,6 @@
 
 <header class="top">
   <nav aria-label="Main">
-    <a class="name" href="#home">Mayukh Guha</a>
     <a href="#home">Home</a>
     <a href="#projects">Projects</a>
     <a href="#story">My story</a>
@@ -197,7 +196,7 @@ function show(first) {
 }
 function setView(name) {
   sections.forEach(s => s.hidden = s.dataset.view !== name);
-  document.querySelectorAll('nav a:not(.name)').forEach(a => {
+  document.querySelectorAll('nav a').forEach(a => {
     if (a.hash === '#' + name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
 }
