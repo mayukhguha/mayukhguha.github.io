@@ -89,6 +89,7 @@ nav .name { font-weight: 700; margin-right: auto; }
 .pubs { list-style: none; padding: 0; margin-bottom: 24px; }
 .pubs li { display: grid; grid-template-columns: 64px 1fr; padding: 16px 0; border-bottom: 1px solid #c3d8d2; }
 .pubs a { font-weight: 600; }
+.pubs .get a { font-weight: 400; }
 .pubs p { font-size: 16px; color: var(--soft); }
 .yr { font-weight: 700; }
 
