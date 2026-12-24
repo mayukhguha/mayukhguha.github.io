@@ -59,6 +59,21 @@ nav a[aria-current] { box-shadow: inset 0 -4px var(--accent); font-weight: 600; 
 .btn { padding: 12px 20px; border: 2px solid var(--on-band); border-radius: 8px; color: var(--on-band); font-weight: 600; text-decoration: none; }
 .btn.main { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 
+/* Motion in the home page drawing */
+.loop { position: relative; }
+.loop > svg { overflow: visible; }
+.ring { fill: none; stroke: var(--accent); stroke-width: 4; opacity: 0; }
+.lit .ring { animation: ring 1.3s ease-out; }
+@keyframes ring { from { transform: scale(1); opacity: .9; } to { transform: scale(1.25); opacity: 0; } }
+.pause { position: absolute; right: 0; bottom: 0; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--pale); opacity: .6; cursor: pointer; }
+.pause:hover, .pause:focus-visible { opacity: 1; }
+.hero .pause svg { display: block; width: 16px; margin: auto; }
+.pause .tri, .pause.off .bars { display: none; }
+.pause.off .tri { display: inline; }
+.motion .wells circle { transition: fill .9s ease; }
+.motion .disc { transition: fill .7s ease; }
+.motion .stop.lit .disc:not([fill="var(--accent)"]) { fill: var(--w4); }
+
 /* Current work */
 .big { font-size: clamp(20px, 2.2vw, 25px); line-height: 1.45; max-width: 44ch; }
 .why { font-size: 19px; }
