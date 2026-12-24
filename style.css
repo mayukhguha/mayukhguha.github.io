@@ -76,11 +76,19 @@ nav a[aria-current] { box-shadow: inset 0 -4px var(--accent); font-weight: 600; 
 .doors b::after { content: " →"; color: var(--mark); }
 .fig { font-weight: 700; font-size: 27px; line-height: 1.12; letter-spacing: -.01em; color: var(--mark); }
 
+/* Inside pages: a centered column under the centered menu */
+.page { max-width: 1008px; }
+.page > h2, .page > .intro { text-align: center; }
+.page > h2 { margin-bottom: 22px; }
+#background h2 { margin-bottom: 40px; }
+.page > .intro { max-width: 60ch; margin: 0 auto 44px; text-wrap: balance; }
+.page > .filters { justify-content: center; margin-bottom: 24px; }
+
 /* Projects */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 .filters button { font: inherit; font-size: 16px; min-height: 44px; padding: 0 16px; border: 1px solid var(--soft); border-radius: 22px; background: #fff; color: var(--ink); cursor: pointer; }
 .filters button[aria-pressed=true] { background: var(--brand); border-color: var(--brand); color: #fff; }
-.projects article { display: grid; grid-template-columns: 280px 1fr; gap: 32px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.projects article { display: grid; grid-template-columns: 250px 1fr; gap: 40px; padding: 28px 0; border-bottom: 1px solid var(--line); }
 .projects article[hidden] { display: none; }
 .projects .where { margin-bottom: 8px; }
 .projects p { max-width: 66ch; }
@@ -89,8 +97,12 @@ nav a[aria-current] { box-shadow: inset 0 -4px var(--accent); font-weight: 600; 
 /* Story */
 .dark { background: var(--band); color: var(--on-band); }
 .story { list-style: none; padding: 0; }
-.story li { display: grid; grid-template-columns: 280px 1fr; gap: 32px; padding: 22px 0; border-top: 1px solid var(--rule); }
-.story .yr { font-size: 22px; color: var(--year); }
+.story li { display: grid; grid-template-columns: 150px 1fr; }
+.story li > div { position: relative; border-left: 2px solid var(--rule); padding: 0 0 38px 40px; }
+.story li:last-child > div { padding-bottom: 4px; }
+.story li > div::before { content: ""; position: absolute; left: -9px; top: 5px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 6px var(--band); }
+.story { max-width: 840px; margin: 0 auto; }
+.story .yr { font-size: 21px; line-height: 1.2; text-align: right; padding-right: 32px; color: var(--year); }
 .story .where { color: var(--pale-text, var(--pale)); margin-bottom: 6px; }
 .story p { max-width: 66ch; }
 .story a { color: var(--on-band); }
@@ -106,7 +118,7 @@ nav a[aria-current] { box-shadow: inset 0 -4px var(--accent); font-weight: 600; 
 /* Background */
 .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
 .cols h3 { margin: 26px 0 10px; }
-.cols > div:last-child h3:first-child { margin-top: 0; }
+.cols h3:first-child { margin-top: 0; }
 .jobs, .plain { list-style: none; padding: 0; }
 .jobs li { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .jobs b { display: block; font-weight: 600; }
@@ -119,9 +131,9 @@ dt { font-weight: 600; }
 dd { margin-bottom: 12px; color: var(--soft); }
 
 /* Contact */
-footer { background: var(--band); color: var(--on-band); padding: 56px 0; border-top: 1px solid var(--edge); }
+footer { background: var(--band); color: var(--on-band); padding: 56px 0; text-align: center; border-top: 1px solid var(--edge); }
 footer a { color: var(--on-band); font-size: 20px; overflow-wrap: anywhere; }
-.links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 12px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 12px; justify-content: center; }
 .links a { font-size: 17px; display: inline-flex; align-items: center; gap: 9px; min-height: 44px; }
 .links .ic { width: 22px; height: 22px; flex: none; color: var(--accent); }
 
@@ -132,11 +144,17 @@ footer a { color: var(--on-band); font-size: 20px; overflow-wrap: anywhere; }
   html { scroll-padding-top: 104px; }
   #lila .why { margin-top: 24px; }
   .hero svg { max-width: 440px; margin: 0 auto; }
-  .projects article, .story li { grid-template-columns: 1fr; gap: 6px; }
+  .projects article { grid-template-columns: 1fr; gap: 6px; }
+  .page > .intro { text-align: left; }
 }
 /* Phones: two rows of three menu items, which stay at the top while scrolling */
 @media (max-width: 600px) {
   nav { display: grid; grid-template-columns: repeat(3, 1fr); padding: 0 8px; }
+  .story li { grid-template-columns: 1fr; }
+  .story .yr { text-align: left; padding: 0 0 4px 28px; border-left: 2px solid var(--rule); }
+  .story li:first-child .yr { border-image: linear-gradient(transparent 50%, var(--rule) 50%) 1; }
+  .story li > div { padding: 0 0 32px 28px; }
+  .story li > div::before { top: -22px; }
   nav a { padding: 10px 4px; min-height: 44px; text-align: center; font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
